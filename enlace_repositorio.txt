@@ -1,26 +1,7 @@
-EVIDENCIA GA7-220501096-AA3-EV01
-Proyecto: BARBIERE 11 - Modulo de Gestion de Clientes
-Aprendiz: Juan Esteban Garzon Riano
+EVIDENCIA GA7-220501096-AA3-EV02
+Proyecto: BARBIERE 11 - Modulo de Gestion de Clientes (pruebas funcionales y de validacion)
+Aprendiz: Juan Esteban Garzón Riaño
 Ficha: 3186590
 
 ENLACE DEL REPOSITORIO EN GITHUB:
-[ Pega aqui la URL de tu repositorio una vez lo subas, ejemplo: ]
-https://github.com/TU-USUARIO/barbiere11-clientes
-
-------------------------------------------------------------
-PASOS PARA SUBIR ESTE PROYECTO A GITHUB (Git ya instalado):
-------------------------------------------------------------
-1. Crear un repositorio vacio en GitHub llamado, por ejemplo, "barbiere11-clientes".
-
-2. Abrir una terminal dentro de la carpeta del proyecto (BARBIERE11-clientes) y ejecutar:
-
-   git init
-   git add .
-   git commit -m "Modulo de Gestion de Clientes - BARBIERE 11 (AA3-EV01)"
-   git branch -M main
-   git remote add origin https://github.com/TU-USUARIO/barbiere11-clientes.git
-   git push -u origin main
-
-3. Copiar la URL del repositorio y reemplazar la linea de arriba en este archivo.
-4. Volver a comprimir la carpeta con el nombre:
-   JUAN_ESTEBAN_GARZON_RIANO_AA3_EV01.zip
+https://github.com/JuanGarzon0810/GA7-220501096-AA3-EV02
